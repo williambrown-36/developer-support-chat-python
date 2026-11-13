@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "developer-support-chat"
+version = "0.1.0"
+description = "Developer support chat workflow"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["support_chat"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
