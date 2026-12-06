@@ -57,3 +57,7 @@ The example above is intentionally minimal. A few things to wire up for real use
 - **Developer Support Chat Python:** By default mail goes through a **shared** verified sender : fine for tests, but generic From + limited volume + shared reputation.
 - **Developer Support Chat Python:** For production, verify **your own** domain: `POST /v1/email/domain/verify` with `{"domain":"mail.yourco.com"}`, add the returned **SPF / DKIM / DMARC** DNS records, then send with `from: "you@mail.yourco.com"`.
 - **Developer Support Chat Python:** Use a dedicated subdomain and **warm it up** (ramp volume over days) to protect deliverability.
+
+## Further reading
+
+- [Python Realtime Presence Accuracy Expectations for Poll API Denominators with 3 Rules](docs/python-realtime-presence-accuracy-expectations-fo-1rt342.md)
