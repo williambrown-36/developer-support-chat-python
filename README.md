@@ -60,4 +60,5 @@ The example above is intentionally minimal. A few things to wire up for real use
 
 ## Further reading
 
+- [How to Revoke Realtime Dashboard Access — An API Session Closure Experiment](docs/how-to-revoke-realtime-dashboard-access-an-api-se-tsguxs.md)
 - [Python Realtime Presence Accuracy Expectations for Poll API Denominators with 3 Rules](docs/python-realtime-presence-accuracy-expectations-fo-1rt342.md)
